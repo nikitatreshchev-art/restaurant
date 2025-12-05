@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Панель администратора</title>
+    <link rel="stylesheet" href="css/style-admin.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500&family=Tilt+Neon&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="admin-panel-page">
+        <!-- Шапка -->
+        <header>
+            <div class="header-container">
+                <!-- Кнопка меню -->
+                <button class="menu-toggle" id="menuToggle">
+                    <i class="fas fa-bars"></i>
+                </button>
+                
+                <!-- Логотип слева -->
+                <div class="logo">
+                    <img src="/images/logo.png" alt="Троицкий" class="logo-img">
+                </div>
+                
+                <!-- Пользователь -->
+                <div class="user-info">
+                    <a href="/register.html" class="user-link">Пользователь</a>
+                </div>
+            </div>
+        </header>
+
+        <!-- Боковое меню -->
+        <aside class="sidebar" id="sidebar">
+            <div class="sidebar-header">
+                <div class="admin-avatar">
+                    <i class="fas fa-user-shield"></i>
+                </div>
+                <div class="admin-info">
+                    <h3 class="admin-name">Администратор</h3>
+                    <p class="admin-role">Панель управления</p>
+                </div>
+                <button class="close-menu" id="closeMenu">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            
+            <nav class="sidebar-nav">
+                <ul class="nav-list">
+                    <li class="nav-item">
+                        <a href="#" class="nav-link active">
+                            <i class="fas fa-tachometer-alt"></i>
+                            <span>Дашборд</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#" class="nav-link">
+                            <i class="fas fa-calendar-alt"></i>
+                            <span>Бронирования</span>
+                            <span class="badge">12</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#" class="nav-link">
+                            <i class="fas fa-users"></i>
+                            <span>Клиенты</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#" class="nav-link">
+                            <i class="fas fa-utensils"></i>
+                            <span>Рестораны</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#" class="nav-link">
+                            <i class="fas fa-chart-bar"></i>
+                            <span>Аналитика</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#" class="nav-link">
+                            <i class="fas fa-cog"></i>
+                            <span>Настройки</span>
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+            
+            <div class="sidebar-footer">
+                <a href="#" class="logout-link">
+                    <i class="fas fa-sign-out-alt"></i>
+                    <span>Выйти</span>
+                </a>
+            </div>
+        </aside>
+
+        <!-- Основной контент -->
+        <main class="admin-main">
+            <div class="admin-container">
+                <h1 class="admin-title">Панель администратора</h1>
+                
+                <!-- Таблица бронирований -->
+                <div class="bookings-table-container">
+                    <table class="bookings-table">
+                        <thead>
+                            <tr>
+                                <th>Пользователь</th>
+                                <th>Номер телефона</th>
+                                <th>Дата и время</th>
+                                <th>Кол-во гостей</th>
+                                <th>Статус брони</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Никита Поровозик</td>
+                                <td>+7 (965) 567 75 56</td>
+                                <td>10.10.2025 18:45</td>
+                                <td>5</td>
+                                <td>
+                                    <select class="status-select">
+                                        <option value="new" selected>Новое</option>
+                                        <option value="cancelled">Отменено</option>
+                                        <option value="completed">Посещение состоялось</option>
+                                    </select>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>Даня Барабан</td>
+                                <td>+7 (987) 345 67 89</td>
+                                <td>14.10.2025 12:30</td>
+                                <td>7</td>
+                                <td>
+                                    <select class="status-select">
+                                        <option value="new">Новое</option>
+                                        <option value="cancelled" selected>Отменено</option>
+                                        <option value="completed">Посещение состоялось</option>
+                                    </select>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>Руслан Пухан</td>
+                                <td>+7 (915) 234 98 75</td>
+                                <td>27.10.2025 21:15</td>
+                                <td>9</td>
+                                <td>
+                                    <select class="status-select">
+                                        <option value="new">Новое</option>
+                                        <option value="cancelled">Отменено</option>
+                                        <option value="completed" selected>Посещение состоялось</option>
+                                    </select>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+                
+                <!-- Разделительная линия и кнопка "Больше" -->
+                <div class="more-section">
+                    <div class="divider-line"></div>
+                    <div class="more-container">
+                        <button class="more-btn">Больше</button>
+                    </div>
+                </div>
+            </div>
+        </main>
+
+        <!-- Подвал -->
+        <footer>
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3 class="footer-title">Популярные города</h3>
+                    <div class="cities-links">
+                        <a href="#" class="city-link">Москва</a>
+                        <a href="#" class="city-link">Санкт - Петербург</a>
+                        <a href="#" class="city-link">Самара</a>
+                        <a href="#" class="city-link">Нижний Новгород</a>
+                        <a href="#" class="city-link">Казань</a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <div class="contacts">
+                        <div class="social-icons">
+                            <a href="#" class="social-link">
+                                <img src="/images/logoVK.png" alt="ВКонтакте" class="social-icon vk-icon">
+                            </a>
+                            <a href="#" class="social-link">
+                                <img src="/images/logoTG.png" alt="Телеграм" class="social-icon tg-icon">
+                            </a>
+                        </div>
+                        <div class="phone-number">+7 (900) - 777 - 77 - 77</div>
+                    </div>
+                </div>
+            </div>
+        </footer>
+    </div>
+    
+    <script src="js/script-admin.js"></script>
+</body>
+</html>

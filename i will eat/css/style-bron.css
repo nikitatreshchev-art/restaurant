@@ -1,0 +1,519 @@
+@import url('https://fonts.googleapis.com/css2?family=Trocchi&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Tilt+Neon&family=Trocchi&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Trocchi', serif;
+    background-color: #FFF8F0;
+    min-height: 100vh;
+    overflow-x: hidden;
+}
+
+.booking-restaurant-page {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Шапка */
+header {
+    padding: 20px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 80px;
+    background-color: #FFF8F0;
+    width: 100%;
+}
+
+.header-container {
+    max-width: 1400px;
+    margin: 0 auto;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.nav-links {
+    display: flex;
+    gap: 30px;
+}
+
+.nav-link {
+    text-decoration: none;
+    color: #aa0000;
+    font-size: 15px;
+    opacity: 0.5;
+    transition: opacity 0.3s ease;
+}
+
+.nav-link:hover {
+    opacity: 1;
+}
+
+.user-info {
+    font-size: 15px;
+    color: #464646;
+}
+
+/* Основной контент */
+.booking-restaurant-main {
+    flex: 1;
+    background-color: #FFF8F0;
+    padding: 40px;
+    width: 100%;
+}
+
+.main-wrapper {
+    max-width: 1400px;
+    margin: 0 auto;
+    display: flex;
+    gap: 40px;
+    align-items: flex-start;
+    min-height: 700px;
+}
+
+/* Левая часть */
+.left-section {
+    flex: 1;
+    position: relative;
+}
+
+.photo-container {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    height: 600px;
+}
+
+.vertical-text {
+    width: 140px;
+    height: 800px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+}
+
+.vertical-img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+.restaurant-photo {
+    width: 550px;
+    height: 800px;
+    flex-shrink: 0;
+    background-color: #f8f8f8;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.photo-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.restaurant-info-overlay {
+    position: absolute;
+    bottom: 20px;
+    left: 20px;
+    right: 20px;
+    background-color: rgba(255, 248, 240, 0.8); /* FFF8F0 с 80% прозрачностью */
+    padding: 25px;
+    border-radius: 10px;
+    min-height: 100px;
+}
+
+.restaurant-cuisine {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 15px;
+}
+
+.cuisine-dot {
+    width: 8px;
+    height: 8px;
+    background-color: #aa0000;
+    border-radius: 50%;
+}
+
+.cuisine-name {
+    font-size: 18px;
+    color: #000;
+}
+
+.restaurant-description {
+    font-size: 16px;
+    color: #000;
+    line-height: 1.5;
+    margin-bottom: 15px;
+}
+
+.restaurant-highlight {
+    color: #aa0000;
+}
+
+.restaurant-details {
+    margin-bottom: 15px;
+}
+
+.restaurant-address {
+    font-size: 14px;
+    color: #737373;
+    margin-bottom: 5px;
+}
+
+.restaurant-hours {
+    font-size: 14px;
+    color: rgba(87, 87, 87, 0.6); /* 575757 с 60% прозрачностью */
+}
+
+.restaurant-rating {
+    position: absolute;
+    bottom: 25px;
+    right: 25px;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.rating-title {
+    font-size: 14px;
+    color: rgba(170, 0, 0, 0.5); /* AA0000 с 50% прозрачностью */
+    margin-right: 5px;
+}
+
+.rating-score {
+    font-size: 16px;
+    color: #97938E;
+    font-weight: bold;
+}
+
+.rating-separator {
+    font-size: 16px;
+    color: #000;
+}
+
+.rating-total {
+    font-size: 16px;
+    color: #aa0000;
+}
+
+.restaurant-icons {
+    position: absolute;
+    bottom: 25px;
+    left: 25px;
+    display: flex;
+    gap: 15px;
+}
+
+.icon {
+    width: 24px;
+    height: 24px;
+    object-fit: contain;
+}
+
+/* Разделительная линия */
+.vertical-divider {
+    width: 1px;
+    height: 650px;
+    background-color: rgba(170, 0, 0, 0.3);
+    align-self: center;
+}
+
+/* Правая часть */
+.right-section {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 40px;
+}
+
+.booking-form-container {
+    max-width: 450px;
+    width: 100%;
+}
+
+.booking-title {
+    font-size: 28px;
+    color: rgba(170, 0, 0, 0.8); /* AA0000 с 80% прозрачностью */
+    margin-bottom: 10px;
+    text-align: center;
+}
+
+.title-line {
+    width: 100%;
+    height: 1px;
+    background-color: rgba(170, 0, 0, 0.3);
+    margin-bottom: 30px;
+}
+
+.booking-form {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.form-label {
+    font-size: 16px;
+    color: rgba(70, 70, 70, 0.5); /* 464646 с 50% прозрачностью */
+}
+
+.form-input {
+    padding: 15px 20px;
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+    font-size: 16px;
+    font-family: 'Trocchi', serif;
+    background-color: #fff;
+    color: #000;
+}
+
+.form-input:focus {
+    outline: none;
+    border-color: #aa0000;
+}
+
+.booking-btn {
+    background-color: #aa0000;
+    color: #ffffff;
+    border: none;
+    border-radius: 8px;
+    padding: 18px 30px;
+    font-size: 16px;
+    font-family: 'Trocchi', serif;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    margin-top: 10px;
+    width: 100%;
+}
+
+.booking-btn:hover {
+    background-color: #990000;
+}
+
+/* Подвал */
+footer {
+    background-color: #464646;
+    color: #fff;
+    padding: 40px;
+    min-height: 187px;
+    width: 100%;
+    margin-top: auto;
+}
+
+.footer-content {
+    max-width: 1480px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    height: 100%;
+}
+
+.cities-section h3 {
+    font-size: 20px;
+    margin-bottom: 15px;
+}
+
+.cities-links {
+    display: flex;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.cities-links a {
+    color: rgba(255, 255, 255, 0.73);
+    text-decoration: none;
+    font-size: 15px;
+    transition: color 0.3s ease;
+}
+
+.cities-links a:hover {
+    color: #fff;
+}
+
+.contacts {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    margin-bottom: 10px;
+}
+
+.social-icons {
+    display: flex;
+    gap: 15px;
+}
+
+.social-link {
+    display: block;
+}
+
+.social-icon {
+    width: 23px;
+    height: 23px;
+    object-fit: contain;
+    transition: opacity 0.3s ease;
+}
+
+.social-icon:hover {
+    opacity: 0.8;
+}
+
+.phone {
+    font-size: 16px;
+    color: #fff;
+    font-family: 'Tilt Neon', sans-serif;
+}
+
+/* Адаптивность */
+@media (max-width: 1400px) {
+    .main-wrapper {
+        max-width: 1200px;
+        gap: 30px;
+    }
+    
+    .restaurant-photo {
+        width: 500px;
+        height: 500px;
+    }
+    
+    .vertical-text {
+        width: 120px;
+        height: 500px;
+    }
+}
+
+@media (max-width: 1200px) {
+    .main-wrapper {
+        flex-direction: column;
+        align-items: center;
+        gap: 40px;
+    }
+    
+    .vertical-divider {
+        display: none;
+    }
+    
+    .photo-container {
+        height: auto;
+        gap: 20px;
+        max-width: 800px;
+        margin: 0 auto;
+    }
+    
+    .right-section {
+        padding: 20px;
+    }
+    
+    .booking-form-container {
+        max-width: 500px;
+    }
+}
+
+@media (max-width: 768px) {
+    header {
+        padding: 15px 20px;
+    }
+    
+    .booking-restaurant-main {
+        padding: 20px;
+    }
+    
+    .photo-container {
+        flex-direction: column;
+        gap: 15px;
+    }
+    
+    .vertical-text {
+        width: 100%;
+        height: 100px;
+        max-width: 500px;
+    }
+    
+    .restaurant-photo {
+        width: 100%;
+        max-width: 400px;
+        height: 400px;
+    }
+    
+    .restaurant-info-overlay {
+        position: relative;
+        bottom: 0;
+        left: 0;
+        right: 0;
+        margin-top: 20px;
+    }
+    
+    .restaurant-rating {
+        position: relative;
+        bottom: 0;
+        right: 0;
+        justify-content: flex-end;
+        margin-top: 15px;
+    }
+    
+    .restaurant-icons {
+        position: relative;
+        bottom: 0;
+        left: 0;
+        margin-top: 15px;
+    }
+    
+    .footer-content {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 30px;
+    }
+    
+    .contacts {
+        align-self: flex-end;
+        margin-bottom: 0;
+    }
+}
+
+@media (max-width: 480px) {
+    .nav-links {
+        gap: 15px;
+    }
+    
+    .booking-title {
+        font-size: 24px;
+    }
+    
+    .form-input {
+        padding: 12px 15px;
+    }
+    
+    .booking-btn {
+        padding: 15px 25px;
+    }
+    
+    .cities-links {
+        gap: 15px;
+    }
+    
+    .contacts {
+        flex-direction: column;
+        gap: 15px;
+        align-self: flex-start;
+    }
+}

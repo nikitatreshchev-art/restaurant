@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Бронирование столиков</title>
+    <link rel="stylesheet" href="css/style-main.css">
+</head>
+<body class="preload">
+    <div class="container">
+        <!-- Шапка -->
+        <header>
+            <div class="header-container">
+                <div class="logo-section">
+                    <div class="logo fade-in-down">
+                        <img src="/images/logo.png" alt="Логотип" class="logo-img">
+                    </div>
+                    <div class="nav-links fade-in-down">
+                        <a href="/admin.html" class="search">Поиск</a>
+                        <a href="/bron.html" class="book">Забронировать</a>
+                    </div>
+                </div>
+                <div class="auth-links fade-in-down">
+                    <a href="/register.html" class="register">Регистрация</a>
+                    <a href="/login.html" class="login">Вход</a>
+                </div>
+            </div>
+        </header>
+
+       <!-- Основной контент -->
+        <main>
+            <div class="main-content-wrapper">
+                <div class="content-left">
+                    <h1 class="main-title fade-in-down">Забронируй столик в ресторане за один клик</h1>
+                    <div class="search-blocks fade-in-up">
+                        <a href="#" class="search-block">
+                            <img src="/images/kitchen.png" alt="Кухня" class="block-icon">
+                            <span>Кухня</span>
+                        </a>
+                        <a href="#" class="search-block">
+                            <img src="/images/gorod.png" alt="Город" class="block-icon">
+                            <span>Город</span>
+                        </a>
+                        <a href="#" class="search-block">Искать</a>
+                    </div>
+                    
+                    <!-- Слайдер -->
+                    <div class="slider-section fade-in-up">
+                        <h2 class="slider-title">Популярные рестораны</h2>
+                        <div class="slider-container">
+                            <div class="slider">
+                                <div class="slide active">
+                                    <img src="/images/res1.webp" alt="Ресторан 1" class="slide-img">
+                                </div>
+                                <div class="slide">
+                                    <img src="/images/res2.jpg" alt="Ресторан 2" class="slide-img">
+                                </div>
+                                <div class="slide">
+                                    <img src="/images/res3.jpg" alt="Ресторан 3" class="slide-img">
+                                </div>
+                                <div class="slide">
+                                    <img src="/images/res4.webp" alt="Ресторан 4" class="slide-img">
+                                </div>
+                            </div>
+                            <button class="slider-btn prev-btn">‹</button>
+                            <button class="slider-btn next-btn">›</button>
+                            <div class="slider-dots">
+                                <span class="dot active" data-slide="0"></span>
+                                <span class="dot" data-slide="1"></span>
+                                <span class="dot" data-slide="2"></span>
+                                <span class="dot" data-slide="3"></span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="girl-image fade-in-right">
+                    <img src="/images/home 1.png" alt="Девушка" class="girl-img">
+                </div>
+            </div>
+        </main>
+
+        <!-- Подвал -->
+        <footer>
+            <div class="footer-content">
+                <div class="cities-section">
+                    <h3>Популярные города</h3>
+                    <div class="cities-links">
+                        <a href="#">Москва</a>
+                        <a href="#">Санкт - Петербург</a>
+                        <a href="#">Самара</a>
+                        <a href="#">Нижний Новгород</a>
+                        <a href="#">Казань</a>
+                    </div>
+                </div>
+                <div class="contacts">
+                    <div class="social-icons">
+                        <a href="#" class="social-link">
+                            <img src="/images/logoVK.png" alt="ВКонтакте" class="social-icon vk-icon">
+                        </a>
+                        <a href="#" class="social-link">
+                            <img src="/images/logoTG.png" alt="Телеграм" class="social-icon tg-icon">
+                        </a>
+                    </div>
+                    <div class="phone">+7 (900) - 777 - 77 - 77</div>
+                </div>
+            </div>
+        </footer>
+    </div>
+    <script src="/js/script-main.js"></script>
+</body>
+</html>

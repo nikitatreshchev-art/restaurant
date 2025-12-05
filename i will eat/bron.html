@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Забронировать столик</title>
+    <link rel="stylesheet" href="css/style-bron.css">
+</head>
+<body>
+    <div class="booking-restaurant-page">
+        <!-- Шапка -->
+        <header>
+            <div class="header-container">
+                <div class="nav-links">
+                    <a href="/index.html" class="nav-link">Главная</a>
+                    <a href="/admin.html" class="nav-link">Поиск</a>
+                </div>
+                <div class="user-info">
+                    <span class="user-name">Пользователь</span>
+                </div>
+            </div>
+        </header>
+
+        <!-- Основной контент -->
+        <main class="booking-restaurant-main">
+            <div class="main-wrapper">
+                <!-- Левая часть -->
+                <div class="left-section">
+                    <div class="photo-container">
+                        <div class="vertical-text left-text">
+                            <img src="/images/left.png" alt="Декоративный текст" class="vertical-img">
+                        </div>
+                        <div class="restaurant-photo">
+                            <img src="/images/fon.png" alt="Ресторан" class="photo-img">
+                        </div>
+                        <div class="vertical-text right-text">
+                            <img src="/images/right.png" alt="Декоративный текст" class="vertical-img">
+                        </div>
+                    </div>
+                    
+                    <div class="restaurant-info-overlay">
+                        <div class="restaurant-cuisine">
+                            <span class="cuisine-dot"></span>
+                            <span class="cuisine-name">Русская</span>
+                        </div>
+                        <p class="restaurant-description">
+                            "<span class="restaurant-highlight">Троицкий</span>" - приглашает вас провести время в уютной и теплой атмосфере нашего заведения.
+                        </p>
+                        <div class="restaurant-details">
+                            <img src="/images/gps.png" alt="Местоположение" class="icon icon-location-small">
+                            <p class="restaurant-address">ул. Московская, д. 7</p>
+                            <p class="restaurant-hours">Время работы: с 10:00 до 23:00</p>
+                        </div>
+                        <div class="restaurant-rating">
+                            <span class="rating-title">Отзывы</span>
+                            <span class="rating-score">4.8</span>
+                            <span class="rating-separator">/</span>
+                            <span class="rating-total">5.0</span>
+                        </div>
+                        <div class="restaurant-icons">
+                            <img src="/images/phone.png" alt="Телефон" class="icon icon-phone">
+                            <img src="/images/place.png" alt="Местоположение" class="icon icon-location">
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Разделительная линия -->
+                <div class="vertical-divider"></div>
+
+                <!-- Правая часть -->
+                <div class="right-section">
+                    <div class="booking-form-container">
+                        <h1 class="booking-title">Забронировать столик</h1>
+                        <div class="title-line"></div>
+                        
+                        <form class="booking-form">
+                            <div class="form-group">
+                                <label class="form-label">Дата и время</label>
+                                <input type="datetime-local" class="form-input">
+                            </div>
+                            
+                            <div class="form-group">
+                                <label class="form-label">Количество гостей</label>
+                                <input type="number" class="form-input" min="1" max="20" placeholder="1-20">
+                            </div>
+                            
+                            <div class="form-group">
+                                <label class="form-label">Номер телефона</label>
+                                <input type="tel" class="form-input" placeholder="+7 (___) ___-__-__">
+                            </div>
+                            
+                            <button type="submit" class="booking-btn">Забронировать</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </main>
+
+        <!-- Подвал -->
+        <footer>
+            <div class="footer-content">
+                <div class="cities-section">
+                    <h3>Популярные города</h3>
+                    <div class="cities-links">
+                        <a href="#">Москва</a>
+                        <a href="#">Санкт - Петербург</a>
+                        <a href="#">Самара</a>
+                        <a href="#">Нижний Новгород</a>
+                        <a href="#">Казань</a>
+                    </div>
+                </div>
+                <div class="contacts">
+                    <div class="social-icons">
+                        <a href="#" class="social-link">
+                            <img src="/images/logoVK.png" alt="ВКонтакте" class="social-icon">
+                        </a>
+                        <a href="#" class="social-link">
+                            <img src="/images/logoTG.png" alt="Телеграм" class="social-icon">
+                        </a>
+                    </div>
+                    <div class="phone">+7 (960) - 777 - 77 - 77</div>
+                </div>
+            </div>
+        </footer>
+    </div>
+</body>
+</html>

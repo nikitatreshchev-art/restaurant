@@ -1,0 +1,587 @@
+@import url('https://fonts.googleapis.com/css2?family=Trocchi&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Tilt+Neon&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Trocchi', serif;
+    background-color: #FFF8F0;
+    min-height: 100vh;
+    overflow-x: hidden;
+}
+
+.register-page {
+    display: flex;
+    min-height: 100vh;
+    position: relative;
+}
+
+/* Более тонкая разделительная линия */
+.register-page::before {
+    content: '';
+    position: absolute;
+    left: 900px;
+    top: 40%;
+    transform: translateY(-50%);
+    width: 0.5px;
+    height: 855px;
+    background-color: rgba(170, 0, 0, 0.5);
+    z-index: 1;
+}
+
+/* Левая часть - ПОДНЯТА И ЦЕНТРИРОВАНА */
+.left-section {
+    width: 900px;
+    min-height: 830px;
+    display: flex;
+    align-items: center; /* Центрируем по вертикали */
+    justify-content: center;
+    padding: 40px;
+    margin-bottom: 100px;
+    margin-top: -50px;
+}
+
+.photo-container {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    height: 720px;
+}
+
+.vertical-text {
+    width: 140px;
+    height: 720px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.vertical-img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+.main-photo {
+    width: 530px;
+    height: 720px;
+    flex-shrink: 0;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.photo-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+/* Правая часть - ПОДНЯТА И ЦЕНТРИРОВАНА */
+.right-section {
+    flex: 1;
+    display: flex;
+    align-items: center; /* Центрируем по вертикали */
+    justify-content: center;
+    padding: 40px;
+    margin-bottom: 120px;
+}
+
+.form-container {
+    text-align: center;
+    max-width: 500px;
+    width: 100%;
+    margin-top: -90px; /* ДОБАВИЛ: поднимаем форму еще выше */
+}
+
+.logo-top {
+    width: 180px;
+    height: 200px;
+    margin: 0 auto -30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-left: 110px;
+}
+
+.logo-img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+.register-title {
+    font-size: 36px;
+    color: rgba(170, 0, 0, 0.6);
+    margin-bottom: 40px;
+    font-weight: normal;
+    margin-left: -15px;
+}
+
+.register-form {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+    align-items: center;
+}
+
+.input-group {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+
+.form-input {
+    width: 420px;
+    height: 55px;
+    background: #ffffff;
+    border: none;
+    border-radius: 8px;
+    padding: 0 20px;
+    font-size: 16px;
+    color: rgba(170, 0, 0, 0.6);
+    font-family: 'Trocchi', serif;
+    outline: none;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.form-input::placeholder {
+    color: rgba(170, 0, 0, 0.6);
+}
+
+.register-btn {
+    width: 200px;
+    height: 75px;
+    background-color: #aa0000;
+    color: #ffffff;
+    border: none;
+    border-radius: 20px;
+    font-size: 18px;
+    font-family: 'Trocchi', serif;
+    cursor: pointer;
+    margin-top: 10px;
+    transition: background-color 0.3s ease;
+    box-shadow: 0 4px 15px rgba(170, 0, 0, 0.3);
+}
+
+.register-btn:hover {
+    background-color: #990000;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(170, 0, 0, 0.4);
+}
+
+/* Подвал */
+.register-footer {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    background-color: #464646;
+    padding: 50px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    min-height: 120px;
+}
+
+.footer-left {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.support-title {
+    font-size: 20px;
+    color: #ffffff;
+    font-weight: normal;
+    text-decoration: none;
+}
+
+.support-email {
+    font-size: 15px;
+    color: rgba(255, 255, 255, 0.8);
+}
+
+.footer-right {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.social-icons {
+    display: flex;
+    gap: 15px;
+}
+
+.social-link {
+    display: block;
+}
+
+.social-icon {
+    width: 23px;
+    height: 23px;
+    object-fit: contain;
+}
+
+.phone-number {
+    font-size: 16px;
+    color: #ffffff;
+    font-family: 'Tilt Neon', sans-serif;
+}
+
+/* ============ АНИМАЦИИ КНОПКИ И ВАЛИДАЦИИ ============ */
+
+/* Анимация нажатия кнопки */
+.register-btn {
+    position: relative;
+    overflow: hidden;
+    transition: all 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+.register-btn:active {
+    animation: buttonClick 0.3s ease;
+    transform: scale(0.95);
+}
+
+@keyframes buttonClick {
+    0% {
+        transform: scale(1);
+        box-shadow: 0 4px 15px rgba(170, 0, 0, 0.3);
+    }
+    50% {
+        transform: scale(0.92);
+        box-shadow: 0 2px 8px rgba(170, 0, 0, 0.2);
+        background-color: #8a0000;
+    }
+    100% {
+        transform: scale(0.95);
+        box-shadow: 0 3px 12px rgba(170, 0, 0, 0.25);
+        background-color: #990000;
+    }
+}
+
+/* Успешное нажатие */
+.register-btn.success {
+    animation: buttonSuccess 0.6s ease;
+    background-color: #28a745 !important;
+}
+
+@keyframes buttonSuccess {
+    0% {
+        transform: scale(0.95);
+        background-color: #aa0000;
+    }
+    50% {
+        transform: scale(1.05);
+        background-color: #28a745;
+        box-shadow: 0 0 20px rgba(40, 167, 69, 0.5);
+    }
+    100% {
+        transform: scale(1);
+        background-color: #28a745;
+    }
+}
+
+/* Пульсация при загрузке */
+.register-btn.loading {
+    animation: buttonPulse 1.5s infinite;
+    cursor: not-allowed;
+}
+
+@keyframes buttonPulse {
+    0%, 100% {
+        background-color: #aa0000;
+        transform: scale(1);
+    }
+    50% {
+        background-color: #cc0000;
+        transform: scale(1.02);
+    }
+}
+
+/* Стили для ошибок */
+.form-input.error {
+    animation: shakeError 0.5s ease;
+    border: 2px solid #dc3545 !important;
+    box-shadow: 0 0 0 3px rgba(220, 53, 69, 0.2) !important;
+    background-color: #fff8f8 !important;
+}
+
+@keyframes shakeError {
+    0%, 100% {
+        transform: translateX(0);
+    }
+    10%, 30%, 50%, 70%, 90% {
+        transform: translateX(-5px);
+    }
+    20%, 40%, 60%, 80% {
+        transform: translateX(5px);
+    }
+}
+
+/* Плавное выделение при фокусе */
+.form-input:focus {
+    animation: focusPulse 0.3s ease;
+    border: 2px solid #aa0000 !important;
+    box-shadow: 0 0 0 3px rgba(170, 0, 0, 0.2) !important;
+    background-color: #fff !important;
+}
+
+@keyframes focusPulse {
+    0% {
+        box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    }
+    50% {
+        box-shadow: 0 0 0 6px rgba(170, 0, 0, 0.1);
+    }
+    100% {
+        box-shadow: 0 0 0 3px rgba(170, 0, 0, 0.2);
+    }
+}
+
+/* Сообщения об ошибках */
+.error-message {
+    height: 0;
+    opacity: 0;
+    color: #dc3545;
+    font-size: 12px;
+    margin-top: 5px;
+    text-align: left;
+    padding-left: 5px;
+    transition: all 0.3s ease;
+    overflow: hidden;
+}
+
+.error-message.active {
+    height: auto;
+    opacity: 1;
+    margin-top: 8px;
+}
+
+/* Плавное появление формы */
+.form-container {
+    animation: fadeInUp 0.8s ease;
+}
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Плавное появление полей */
+.input-group {
+    animation: fadeIn 0.5s ease;
+    animation-fill-mode: both;
+}
+
+.input-group:nth-child(1) { animation-delay: 0.1s; }
+.input-group:nth-child(2) { animation-delay: 0.2s; }
+.input-group:nth-child(3) { animation-delay: 0.3s; }
+.input-group:nth-child(4) { animation-delay: 0.4s; }
+.input-group:nth-child(5) { animation-delay: 0.5s; }
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateX(-20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+/* Валидное поле */
+.form-input.valid {
+    border: 2px solid #28a745 !important;
+    background-color: #f8fff9 !important;
+    box-shadow: 0 0 0 3px rgba(40, 167, 69, 0.1) !important;
+}
+
+/* Адаптивность */
+@media (max-width: 1400px) {
+    .left-section {
+        width: 700px;
+    }
+    
+    .photo-container {
+        gap: 12px;
+    }
+    
+    .main-photo {
+        width: 480px;
+        height: 650px;
+    }
+    
+    .vertical-text {
+        width: 130px;
+        height: 650px;
+    }
+    
+    .form-container {
+        margin-top: -40px;
+        max-width: 450px;
+    }
+}
+
+@media (max-width: 1200px) {
+    .register-page {
+        flex-direction: column;
+    }
+    
+    .left-section {
+        width: 100%;
+        min-height: auto;
+        padding: 60px 20px 40px; /* УВЕЛИЧИЛ: больше отступ сверху */
+        align-items: flex-start; /* На мобильных выравниваем по верху */
+    }
+    
+    .photo-container {
+        height: auto;
+        gap: 20px;
+        max-width: 900px;
+        margin: 0 auto;
+    }
+    
+    .vertical-text {
+        height: 500px;
+    }
+    
+    .main-photo {
+        height: 500px;
+    }
+    
+    .right-section {
+        padding: 40px 20px 60px; /* УВЕЛИЧИЛ: больше отступ снизу */
+        align-items: flex-start;
+    }
+    
+    .form-container {
+        margin-top: 0; /* На мобильных убираем отрицательный margin */
+        max-width: 500px;
+        margin: 0 auto;
+    }
+    
+    .logo-top {
+        margin-left: 0;
+    }
+    
+    .register-title {
+        margin-left: 0;
+    }
+    
+    .register-footer {
+        position: relative;
+        margin-top: auto;
+    }
+}
+
+@media (max-width: 768px) {
+    .left-section {
+        padding: 50px 20px 30px;
+    }
+
+     .form-container {
+        max-width: 450px; /* Увеличил для планшетов */
+    }
+    
+    .photo-container {
+        flex-direction: column;
+        gap: 15px;
+    }
+    
+    .vertical-text {
+        width: 100%;
+        height: 120px;
+        max-width: 500px;
+        order: -1;
+    }
+    
+    .vertical-text:last-child {
+        order: 1;
+    }
+    
+    .main-photo {
+        width: 100%;
+        max-width: 400px;
+        height: 450px;
+        order: 0;
+    }
+    
+    .right-section {
+        padding: 30px 20px 50px;
+    }
+    
+    .form-input {
+        width: 100%;
+        max-width: 420px;
+    }
+    
+    .logo-top {
+        width: 120px;
+        height: 135px;
+    }
+    
+    .register-footer {
+        flex-direction: column;
+        gap: 20px;
+        text-align: center;
+    }
+    
+    .footer-right {
+        flex-direction: column;
+        gap: 15px;
+    }
+}
+
+@media (max-width: 480px) {
+    .left-section {
+        padding: 40px 15px 20px;
+    }
+    
+    .right-section {
+        padding: 20px 15px 40px;
+    }
+    
+    .main-photo {
+        height: 350px;
+    }
+    
+    .vertical-text {
+        height: 80px;
+    }
+    
+    .register-title {
+        font-size: 28px;
+        margin-bottom: 30px;
+    }
+    
+    .register-btn {
+        width: 100%;
+        max-width: 200px;
+        height: 70px;
+        border-radius: 15px;
+    }
+    
+    .logo-top {
+        width: 100px;
+        height: 113px;
+        margin-bottom: 20px;
+    }
+    
+    .form-input {
+        height: 45px;
+    }
+}

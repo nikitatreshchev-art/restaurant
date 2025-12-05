@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Регистрация</title>
+    <link rel="stylesheet" href="css/style-reg.css">
+</head>
+<body>
+    <div class="register-page">
+        <!-- Левая часть с фотографией -->
+        <div class="left-section">
+            <div class="photo-container">
+                <div class="vertical-text left-text">
+                    <img src="/images/left.png" alt="Декоративный текст слева" class="vertical-img">
+                </div>
+                <div class="main-photo">
+                    <img src="/images/фон.png" alt="Основное фото" class="photo-img">
+                </div>
+                <div class="vertical-text right-text">
+                    <img src="/images/right.png" alt="Декоративный текст справа" class="vertical-img">
+                </div>
+            </div>
+        </div>
+
+        <!-- Правая часть с формой -->
+        <div class="right-section">
+            <div class="form-container">
+                <div class="logo-top">
+                    <img src="/images/logo2.png" alt="Логотип" class="logo-img">
+                </div>
+                
+                <h1 class="register-title">Регистрация</h1>
+                
+                <form class="register-form" id="registrationForm">
+                    <div class="input-group">
+                        <input type="text" class="form-input" placeholder="Логин" id="login" data-required="true">
+                        <div class="error-message" id="login-error"></div>
+                    </div>
+                    
+                    <div class="input-group">
+                        <input type="text" class="form-input" placeholder="Фамилия и имя" id="fullname" data-required="true">
+                        <div class="error-message" id="fullname-error"></div>
+                    </div>
+                    
+                    <div class="input-group">
+                        <input type="tel" class="form-input" placeholder="Номер телефона" id="phone" data-required="true">
+                        <div class="error-message" id="phone-error"></div>
+                    </div>
+                    
+                    <div class="input-group">
+                        <input type="email" class="form-input" placeholder="Адрес электронной почты" id="email" data-required="true">
+                        <div class="error-message" id="email-error"></div>
+                    </div>
+                    
+                    <div class="input-group">
+                        <input type="password" class="form-input" placeholder="Пароль" id="password" data-required="true">
+                        <div class="error-message" id="password-error"></div>
+                    </div>
+                    
+                    <button type="submit" class="register-btn" id="submitBtn">Зарегистрироваться</button>
+                </form>
+            </div>
+        </div>
+
+        <!-- Подвал -->
+        <footer class="register-footer">
+            <div class="footer-left">
+                <a class="support-title" href="">Поддержка</a>
+                <p class="support-email">i.will.eat@gmail.com</p>
+            </div>
+            <div class="footer-right">
+                <div class="social-icons">
+                    <a href="#" class="social-link">
+                        <img src="/images/logoVK.png" alt="ВКонтакте" class="social-icon">
+                    </a>
+                    <a href="#" class="social-link">
+                        <img src="/images/logoTG.png" alt="Телеграм" class="social-icon">
+                    </a>
+                </div>
+                <div class="phone-number">+7 (900) - 777 - 77 - 77</div>
+            </div>
+        </footer>
+    </div>
+    
+    <script src="/js/script-reg.js"></script>
+</body>
+</html>
